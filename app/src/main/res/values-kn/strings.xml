@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">ರೈತ-ವಾರ್ತೆ</string>
+    <string name="home">ಮುಖಪುಟ</string>
+    <string name="categories">ವಿಭಾಗಗಳು</string>
+    <string name="stories">ಯಶೋಗಾಥೆಗಳು</string>
+    <string name="expert_ask">ಎಐ ತಜ್ಞ</string>
+    <string name="daily_tips">ದೈನಂದಿನ ಕೃಷಿ ಸಲಹೆಗಳು</string>
+    <string name="ask_expert">ಎಐ ತಜ್ಞರನ್ನು ಕೇಳಿ</string>
+    <string name="upload_desc">ತಕ್ಷಣದ ಸಲಹೆ ಪಡೆಯಲು ಫೋಟೋ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ ಅಥವಾ ಸಮಸ್ಯೆಯನ್ನು ವಿವರಿಸಿ.</string>
+    <string name="upload_button">ಎಲೆಯ ಚಿತ್ರ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ</string>
+    <string name="describe_issue">ಸಮಸ್ಯೆಯನ್ನು ವಿವರಿಸಿ</string>
+    <string name="analyze_ai">ಎಐ ಮೂಲಕ ವಿಶ್ಲೇಷಿಸಿ</string>
+    <string name="analyzing">ಎಐ ವಿಶ್ಲೇಷಿಸುತ್ತಿದೆ...</string>
+    <string name="ai_response">ಎಐ ತಜ್ಞರ ಪ್ರತಿಕ್ರಿಯೆ</string>
+    <string name="inspirational_stories">ಸ್ಪೂರ್ತಿದಾಯಕ ಕಥೆಗಳು</string>
+    <string name="before">ಮೊದಲು</string>
+    <string name="after">ನಂತರ</string>
+    <string name="empowering_farmers">ಎಐ ಮೂಲಕ ರೈತರ ಸಬಲೀಕರಣ</string>
+    <string name="recommended_for">ಶಿಫಾರಸು ಪ್ರದೇಶಗಳು: </string>
+    <string name="pest_label">ಕೀಟ: </string>
+</resources>

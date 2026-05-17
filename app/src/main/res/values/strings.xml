@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Raitha-Varta</string>
+    <string name="home">Home</string>
+    <string name="categories">Categories</string>
+    <string name="stories">Stories</string>
+    <string name="expert_ask">AI Expert</string>
+    <string name="daily_tips">Daily Farming Tips</string>
+    <string name="ask_expert">Ask the AI Expert</string>
+    <string name="upload_desc">Upload a photo or describe the issue to get instant advice.</string>
+    <string name="upload_button">Upload Leaf Image</string>
+    <string name="describe_issue">Describe the issue</string>
+    <string name="analyze_ai">Analyze with AI</string>
+    <string name="analyzing">AI is analyzing your request...</string>
+    <string name="ai_response">AI Expert Response</string>
+    <string name="inspirational_stories">Inspirational Stories</string>
+    <string name="before">Before</string>
+    <string name="after">After</string>
+    <string name="empowering_farmers">Empowering Farmers with AI</string>
+    <string name="recommended_for">Recommended for: </string>
+    <string name="pest_label">Pest: </string>
+</resources>
